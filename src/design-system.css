@@ -1,0 +1,23 @@
+/* StockFlow design tokens. Dark owner shell and warm consumer shop share semantic states. */
+:root {
+  --sf-font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --sf-font-display: 'Manrope', system-ui, -apple-system, sans-serif;
+  --sf-space-1: 4px;
+  --sf-space-2: 8px;
+  --sf-space-3: 12px;
+  --sf-space-4: 16px;
+  --sf-space-6: 24px;
+  --sf-radius-control: 6px;
+  --sf-radius-card: 12px;
+  --sf-healthy: #43d4a1;
+  --sf-low: #f3b64c;
+  --sf-critical: #ee7278;
+  --sf-inbound: #69aef4;
+  --sf-overstock: #b494ef;
+  --sf-owner-bg: #0b1422;
+  --sf-owner-panel: #142236;
+  --sf-owner-accent: #35d8c1;
+  --sf-consumer-bg: #fbf8f2;
+  --sf-consumer-accent: #647d56;
+  --sf-focus: #42dcca;
+}
